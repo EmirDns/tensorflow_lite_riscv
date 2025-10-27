@@ -83,7 +83,7 @@ build_bare32/src/main.cc.o: src/main.cc \
  tflm-tree/tensorflow/lite/micro/kernels/svdf.h \
  tflm-tree/tensorflow/lite/micro/kernels/transpose_conv.h \
  tflm-tree/tensorflow/lite/micro/kernels/unidirectional_sequence_lstm.h \
- include/mnist_model.h include/input_int8_seven.h
+ include/mnist_model.h include/input_int8_two.h
 tflm-tree/tensorflow/lite/schema/schema_generated.h:
 tflm-tree/third_party/flatbuffers/include/flatbuffers/flatbuffers.h:
 tflm-tree/third_party/flatbuffers/include/flatbuffers/array.h:
@@ -169,4 +169,4 @@ tflm-tree/tensorflow/lite/micro/kernels/svdf.h:
 tflm-tree/tensorflow/lite/micro/kernels/transpose_conv.h:
 tflm-tree/tensorflow/lite/micro/kernels/unidirectional_sequence_lstm.h:
 include/mnist_model.h:
-include/input_int8_seven.h:
+include/input_int8_two.h:
